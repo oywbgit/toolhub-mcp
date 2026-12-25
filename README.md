@@ -1,5 +1,7 @@
 # WebSwiftKit ToolHub — MCP Server
 
+[![WebSwiftKit ToolHub MCP connector](https://glama.ai/mcp/connectors/com.webswiftkit/toolhub/badges/score.svg)](https://glama.ai/mcp/connectors/com.webswiftkit/toolhub)
+
 Remote MCP server for [WebSwiftKit 迅网工具箱](https://webswiftkit.com). 17 free text and developer
 tools behind a single Streamable HTTP endpoint — no API key, no sign-up, no side effects.
 
